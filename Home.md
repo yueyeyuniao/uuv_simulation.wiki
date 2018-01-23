@@ -5,7 +5,8 @@ cd ~/catkin_ws/src
 catkin_init_workspace
 wstool init
 
-git clone here
+git clone here 
+(git checkout 9a8fb3e) for kinetic
 
 source /usr/share/gazebo-7/setup.sh
 source /opt/ros/kinetic/setup.bash
